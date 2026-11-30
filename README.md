@@ -348,6 +348,14 @@ The xb binary is built static (`CGO_ENABLED=0`) so it can be bind-mounted into t
 
 ---
 
+## Status
+
+v0.1 is built: the core sandbox on macOS (Seatbelt) and Linux (bwrap), the guardian proxy, live
+`xb --allow` updates, `xb --doctor`, cgroup limits on Linux and opencode support. Not worked on
+since June 2026. Next: revisit the whole project before choosing from the roadmap below.
+
+---
+
 ## Roadmap
 
 | Version | Feature |
